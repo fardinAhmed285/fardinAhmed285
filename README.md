@@ -9,18 +9,18 @@
     alt="AI engineering interests"
   />
 </p>
-
+<p align="center">
+  <a href="https://fardinahmed285.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_PERSONAL_PORTFOLIO-Visit_My_Website-F05252?style=for-the-badge" alt="Personal Portfolio" />
+  </a>
+</p>
 ---
 
 <blockquote>
   <code>Building intelligent systems, not just model demos.</code>
 </blockquote>
 
-<p align="center">
-  <a href="https://fardinahmed285.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_PERSONAL_PORTFOLIO-Visit_My_Website-F05252?style=for-the-badge" alt="Personal Portfolio" />
-  </a>
-</p>
+
 
 ## `01 / IDENTITY`
 

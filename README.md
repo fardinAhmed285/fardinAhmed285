@@ -59,7 +59,7 @@ AREAS OF INTEREST
 [06] SIMULATION       / Unity, AI behaviour, autonomous agents
 ```
 
-## `03 / SELECTED PROJECT`
+## `03 / SELECTED PROJECTS`
 
 <table>
   <tr>
